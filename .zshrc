@@ -36,19 +36,6 @@ alias php82="brew unlink php && brew link php@8.2 --force"
 alias php83="brew unlink php && brew link php@8.3 --force"
 alias php84="brew unlink php && brew link php@8.4 --force"
 
-# Custom Functions
-function myip() {
-    /usr/bin/curl 'https://api.ipify.org?format=json'
-}
-
-function git-novpn() {
-    sudo hostess add gitlab.varbi.com 172.30.1.210
-}
-
-function git-vpn() {
-    sudo hostess add gitlab.varbi.com 98.128.240.158
-}
-
 # Completion System
 zstyle ':completion:*:*:git:*' script ~/.zsh/git-completion.bash
 fpath=(~/.zsh $fpath)
