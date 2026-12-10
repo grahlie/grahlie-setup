@@ -29,27 +29,8 @@ alias dlang="docker exec -e APPLICATION_ENV=development ibrav-dev.com php /var/w
 
 # Laravel Sail
 alias sail='[ -f sail ] && sh sail || sh vendor/bin/sail'
-alias rlreset="sail artisan realcruit:development"
 
 # Server Aliases
-alias prod="ssh -p2222 grahl@185.99.36.221"
-alias stage="ssh mathias@193.93.251.176"
-alias db="ssh -p 2200 mathias@185.99.36.221"
-alias rc-web="ssh -p22 grahl@193.93.248.189"
-alias rc-db="ssh mathias@193.93.248.54"
-alias rc-app="ssh -p 26209 mathias@193.93.251.225"
-alias rc-staging="ssh -p26209 mathias@193.93.250.167"
-alias rc-staging-db="ssh mathias@193.93.248.12"
-alias aspose="ssh -p 26209 mathias@193.93.248.31"
-alias opensearch01="ssh -p26209 mathias@193.93.249.226"
-alias opensearch02="ssh -p26209 mathias@193.93.251.106"
-alias opensearch03="ssh -p26209 mathias@193.93.248.90"
-alias mail01="ssh -p26209 mathias@193.93.250.129"
-alias mail02="ssh -p26209 mathias@5.150.254.51"
-alias gitlab="ssh -p26209 mathias@172.30.1.210"
-alias jump="ssh -p26209 mathias@98.128.240.158"
-alias ansible="ssh -J office-jump -p 26209 ansible@172.30.1.251"
-alias files="ssh grahl@193.93.251.100"
 alias php81="brew unlink php && brew link php@8.1 --force"
 alias php82="brew unlink php && brew link php@8.2 --force"
 alias php83="brew unlink php && brew link php@8.3 --force"
